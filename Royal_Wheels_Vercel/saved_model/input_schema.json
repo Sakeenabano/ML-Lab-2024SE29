@@ -1,0 +1,138 @@
+{
+  "model_name": "Royal Wheels",
+  "fields": {
+    "brand": {
+      "type": "string",
+      "allowed": [
+        "Audi",
+        "BMW",
+        "Changan",
+        "Chevrolet",
+        "Classic & Antiques",
+        "Daewoo",
+        "Daihatsu",
+        "FAW",
+        "Honda",
+        "Hyundai",
+        "KIA",
+        "Land Rover",
+        "Lexus",
+        "Mazda",
+        "Mercedes",
+        "Mitsubishi",
+        "Nissan",
+        "Other Brands",
+        "Porsche",
+        "Range Rover",
+        "Subaru",
+        "Suzuki",
+        "Toyota"
+      ],
+      "example": "Honda"
+    },
+    "model": {
+      "type": "string",
+      "description": "Model matching selected brand",
+      "example": "Civic VTi Oriel Prosmatec"
+    },
+    "year": {
+      "type": "integer",
+      "min": 1995,
+      "max": 2020,
+      "example": 2016
+    },
+    "condition": {
+      "type": "string",
+      "allowed": [
+        "Used",
+        "New"
+      ],
+      "example": "Used"
+    },
+    "fuel": {
+      "type": "string",
+      "allowed": [
+        "CNG",
+        "Diesel",
+        "Hybrid",
+        "LPG",
+        "Petrol"
+      ],
+      "example": "Petrol"
+    },
+    "registered_city": {
+      "type": "string",
+      "allowed": [
+        "Abbottabad",
+        "Ali Masjid",
+        "Askoley",
+        "Attock",
+        "Badin",
+        "Bagh",
+        "Bahawalnagar",
+        "Bahawalpur",
+        "Bela",
+        "Bhimber",
+        "Chilas",
+        "Chiniot",
+        "Chitral",
+        "Dera Ghazi Khan",
+        "Faisalabad",
+        "Gujranwala",
+        "Gujrat",
+        "Haripur",
+        "Hyderabad",
+        "Islamabad",
+        "Jhelum",
+        "Kandhura",
+        "Karachi",
+        "Karak",
+        "Kasur",
+        "Khairpur",
+        "Khanewal",
+        "Khanpur",
+        "Khaplu",
+        "Khushab",
+        "Kohat",
+        "Lahore",
+        "Larkana",
+        "Lasbela",
+        "Mandi Bahauddin",
+        "Mardan",
+        "Mirpur",
+        "Multan",
+        "Muzaffargarh",
+        "Nawabshah",
+        "Nowshera",
+        "Okara",
+        "Peshawar",
+        "Quetta",
+        "Rahimyar Khan",
+        "Rawalpindi",
+        "Sahiwal",
+        "Sargodha",
+        "Sialkot",
+        "Sukkur",
+        "Swat",
+        "Tank",
+        "Unknown",
+        "Wah"
+      ],
+      "example": "Lahore"
+    },
+    "kms_driven": {
+      "type": "integer",
+      "min": 1,
+      "max": 400000,
+      "example": 60000
+    },
+    "sale_type": {
+      "type": "string",
+      "allowed": [
+        "Cash",
+        "Installment/Leasing"
+      ],
+      "example": "Cash"
+    }
+  }
+}

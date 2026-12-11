@@ -1,0 +1,6 @@
+{
+  "model_name": "Royal Wheels",
+  "test_mae_lakh": 1.6807,
+  "test_rmse_lakh": 5.8491,
+  "test_r2": 0.6488
+}
