@@ -24,9 +24,10 @@ Open `http://127.0.0.1:8000/docs` for API documentation.
 - `GET /api/health`
 - `GET /api/options`
 - `POST /api/predict`
-- https://mllab07deployment.vercel.app/
+- 
 
 ## Deploy to Vercel
 Import this project repository in Vercel and keep `vercel.json`. After deployment, verify `/api/health`, `/api/options`, and `/api/docs`.
 
 The website uses the original Lab 06 model and only presents the options defined in its saved input schema. The visual design does not change the model or its predictions.
+https://mllab07deployment.vercel.app/
